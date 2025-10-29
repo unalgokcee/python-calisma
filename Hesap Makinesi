@@ -1,0 +1,19 @@
+ilksayi = int(input('ilk sayiyi giriniz. '))
+ikincisayi =int(input('ikinci sayiyi giriniz.'))
+islem = input("""yapmak istediginiz islemi giriniz.
+(toplama: +,cikarma: -,carpma: *,bolme: /)
+""")
+
+if islem == '+':
+  print("sonuc:"+str(ilksayi+ikincisayi))
+
+
+elif islem == '-':
+  print("sonuc: " +str(ilksayi-ikincisayi))
+
+elif islem == '*':
+  print("sonuc: " +str(ilksayi* ikincisayi))
+
+elif islem == '/':
+  print("sonuc: " +str(ilksayi/ikincisayi))
+  
