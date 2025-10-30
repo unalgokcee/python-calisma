@@ -6,7 +6,7 @@ islem = input("""yapmak istediginiz islemi giriniz.
 if ikincisayi == 0 and islem == '/':
   print('sayi sifira bolunmez')
 
-if islem == '+':
+elif islem == '+':
   print("sonuc:"+str(ilksayi+ikincisayi))
 
 
