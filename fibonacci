@@ -1,0 +1,14 @@
+def fibonacci_dongu(n):
+  a,b= 0,1
+  if n == 1:
+    return [a]
+  if n == 2:
+    return [a,b]
+  fib_dizi = [a,b]
+  i = 0
+  while len(fib_dizi) < n:
+      fib_dizi.append(fib_dizi[i] + fib_dizi[i+1])
+      i = i+1
+  return fib_dizi
+print(f'ilk on fibonacci sayisi(dongu ile):{fibonacci_dongu(20)}')
+#fibonacci_dongu(10)
