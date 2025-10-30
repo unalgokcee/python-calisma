@@ -3,6 +3,8 @@ ikincisayi =int(input('ikinci sayiyi giriniz.'))
 islem = input("""yapmak istediginiz islemi giriniz.
 (toplama: +,cikarma: -,carpma: *,bolme: /)
 """)
+if ikincisayi == 0 and islem == '/':
+  print('sayi sifira bolunmez')
 
 if islem == '+':
   print("sonuc:"+str(ilksayi+ikincisayi))
